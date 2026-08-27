@@ -175,7 +175,6 @@ public class CopycatPanelBlock extends WaterloggedCopycatBlock {
 
 	@Override
 	public boolean hidesNeighborFace(BlockGetter level, BlockPos pos, BlockState state, BlockState neighborState,
-									 Direction dir) {
 		Direction dir) {
 		BlockPos otherPos = pos.relative(dir);
 		BlockState material = getMaterial(level, pos);
